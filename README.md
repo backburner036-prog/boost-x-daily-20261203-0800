@@ -1,8 +1,8 @@
 # Boost make.fun's newest posts on X — 3 Dec 2026
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/boost-x-daily-20261203-0800)
-[![Node.js 22](https://img.shields.io/badge/node-%3E%3D22-339933)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · boost-x-daily-20261203-0800](https://make.fun/badge/boost-x-daily-20261203-0800.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
+[![rank](https://make.fun/badge/boost-x-daily-20261203-0800/backburner036-prog/boost-x-daily-20261203-0800/rank.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
+[![reward](https://make.fun/badge/boost-x-daily-20261203-0800/backburner036-prog/boost-x-daily-20261203-0800/reward.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
 
 Entry for make.fun's **"Boost make.fun's newest posts on X"** bounty
 ([boost-x-daily-20261203-0800](https://make.fun/bounty/boost-x-daily-20261203-0800),
